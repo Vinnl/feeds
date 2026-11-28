@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-11-28T00:38:49.086Z</updated>
+    <updated>2026-11-28T14:27:14.674Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -45,7 +45,7 @@
         <id>https://en.wikipedia.org/wiki/Roma_Mitchell</id>
         <link href="https://en.wikipedia.org/wiki/Roma_Mitchell"/>
         <updated>2026-11-28T00:38:46.951Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Roma_Mitchell" title="Roma Mitchell">Roma Mitchell</a></b> became the first woman judge of Australia's Supreme Court despite believing that there was "no excitement" in a judge's life?]]></content>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Roma_Mitchell" title="Roma Mitchell">Roma Mitchell</a></b> became the first woman judge of an Australian supreme court despite believing that there was "no excitement" in a judge's life?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[HomeView]]></title>
