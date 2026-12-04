@@ -2,63 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-03T19:00:39.712Z</updated>
+    <updated>2026-12-04T14:03:31.063Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
-        <title type="html"><![CDATA[Agnes Chow]]></title>
-        <id>https://en.wikipedia.org/wiki/Agnes_Chow</id>
-        <link href="https://en.wikipedia.org/wiki/Agnes_Chow"/>
-        <updated>2026-12-03T19:00:36.097Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Agnes_Chow" title="Agnes Chow">Agnes Chow</a></b> <i>(pictured)</i>, a pro-democracy activist, has also reviewed viral videos?]]></content>
+        <title type="html"><![CDATA[Cartwheeling Boys]]></title>
+        <id>https://en.wikipedia.org/wiki/Cartwheeling_Boys</id>
+        <link href="https://en.wikipedia.org/wiki/Cartwheeling_Boys"/>
+        <updated>2026-12-04T14:03:29.094Z</updated>
+        <content type="html"><![CDATA[... that the monument <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Cartwheeling_Boys" title="Cartwheeling Boys">Cartwheeling Boys</a></b></i> <i>(pictured)</i> was commissioned in 1977 to commemorate 30 years of friendly relations between <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Düsseldorf" title="Düsseldorf">Düsseldorf, Germany</a>, and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Reading,_Berkshire" title="Reading, Berkshire">Reading, England</a>?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Local Workers' Federation]]></title>
-        <id>https://en.wikipedia.org/wiki/Local_Workers'_Federation</id>
-        <link href="https://en.wikipedia.org/wiki/Local_Workers'_Federation"/>
-        <updated>2026-12-03T19:00:36.099Z</updated>
-        <content type="html"><![CDATA[... that the Bolivian <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Local_Workers'_Federation" title="Local Workers' Federation">Local Workers' Federation</a></b> helped to <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/1936_Bolivian_coup_d'état" title="1936 Bolivian coup d'état">bring down governments in 1936</a> and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/1946_La_Paz_riots" title="1946 La Paz riots">again in 1946</a>, then opposed the governments that replaced them?]]></content>
+        <title type="html"><![CDATA[Velma Grant]]></title>
+        <id>https://en.wikipedia.org/wiki/Velma_Grant</id>
+        <link href="https://en.wikipedia.org/wiki/Velma_Grant"/>
+        <updated>2026-12-04T14:03:29.096Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Velma_Grant" title="Velma Grant">Velma Grant</a></b> received a construction loan of more than $2<span typeof="mw:Entity">&nbsp;</span>million for a Los Angeles County housing development for African Americans?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tabitha Byron]]></title>
-        <id>https://en.wikipedia.org/wiki/Tabitha_Byron</id>
-        <link href="https://en.wikipedia.org/wiki/Tabitha_Byron"/>
-        <updated>2026-12-03T19:00:36.100Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Tabitha_Byron" title="Tabitha Byron">Tabitha Byron</a></b> played a "sassy business lady" in an advertisement at the age of five?]]></content>
+        <title type="html"><![CDATA[widyalayas]]></title>
+        <id>https://en.wikipedia.org/wiki/Widyalaya</id>
+        <link href="https://en.wikipedia.org/wiki/Widyalaya"/>
+        <updated>2026-12-04T14:03:29.108Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Widyalaya" title="Widyalaya">widyalayas</a></b> are a type of Hindu religious school in Indonesia?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[an experimental nuclear reactor]]></title>
-        <id>https://en.wikipedia.org/wiki/Molten_Chloride_Reactor_Experiment</id>
-        <link href="https://en.wikipedia.org/wiki/Molten_Chloride_Reactor_Experiment"/>
-        <updated>2026-12-03T19:00:36.104Z</updated>
-        <content type="html"><![CDATA[... that sodium chloride can be used both in food and in <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Molten_Chloride_Reactor_Experiment" title="Molten Chloride Reactor Experiment">an experimental nuclear reactor</a></b>?]]></content>
+        <title type="html"><![CDATA[Tom Armstrong Bowes]]></title>
+        <id>https://en.wikipedia.org/wiki/Tom_Armstrong_Bowes</id>
+        <link href="https://en.wikipedia.org/wiki/Tom_Armstrong_Bowes"/>
+        <updated>2026-12-04T14:03:29.113Z</updated>
+        <content type="html"><![CDATA[... that after <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Tom_Armstrong_Bowes" title="Tom Armstrong Bowes">Tom Armstrong Bowes</a></b><span class="nowrap"><span typeof="mw:Entity">'</span>s</span> collection of stone tools and Roman pottery outgrew his home, it became a founding component for <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Herne_Bay_Museum_and_Gallery" title="Herne Bay Museum and Gallery">Herne Bay Museum</a>'s collection?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Krishnaraj]]></title>
-        <id>https://en.wikipedia.org/wiki/Krishnaraj_(singer)</id>
-        <link href="https://en.wikipedia.org/wiki/Krishnaraj_(singer)"/>
-        <updated>2026-12-03T19:00:36.105Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Krishnaraj_(singer)" title="Krishnaraj (singer)">Krishnaraj</a></b> sang more than 300 Tamil film songs?]]></content>
+        <title type="html"><![CDATA[1971 Kurchatov Institute criticality accidents]]></title>
+        <id>https://en.wikipedia.org/wiki/1971_Kurchatov_Institute_criticality_accidents</id>
+        <link href="https://en.wikipedia.org/wiki/1971_Kurchatov_Institute_criticality_accidents"/>
+        <updated>2026-12-04T14:03:29.114Z</updated>
+        <content type="html"><![CDATA[... that the use of <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Poly(methyl_methacrylate)" title="Poly(methyl methacrylate)">Plexiglass</a> in an experimental nuclear reactor was partly responsible for one of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/1971_Kurchatov_Institute_criticality_accidents" title="1971 Kurchatov Institute criticality accidents">1971 Kurchatov Institute criticality accidents</a></b>?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[travelled around the world in his late sixties]]></title>
-        <id>https://en.wikipedia.org/wiki/East_to_West_(book)</id>
-        <link href="https://en.wikipedia.org/wiki/East_to_West_(book)"/>
-        <updated>2026-12-03T19:00:36.106Z</updated>
-        <content type="html"><![CDATA[... that historian <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Arnold_J._Toynbee" title="Arnold J. Toynbee">Arnold J. Toynbee</a> <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/East_to_West_(book)" title="East to West (book)">travelled around the world in his late sixties</a></b> to visit the remains of civilizations that he had previously studied only through books?]]></content>
+        <title type="html"><![CDATA[Mario Andrésol]]></title>
+        <id>https://en.wikipedia.org/wiki/Mario_Andr%C3%A9sol</id>
+        <link href="https://en.wikipedia.org/wiki/Mario_Andr%C3%A9sol"/>
+        <updated>2026-12-04T14:03:29.115Z</updated>
+        <content type="html"><![CDATA[... that, after the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/2010_Haiti_earthquake" title="2010 Haiti earthquake">2010 Haiti earthquake</a>, Haitian National Police director-general <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mario_Andrésol" title="Mario Andrésol">Mario Andrésol</a></b><span class="nowrap"><span typeof="mw:Entity">'</span>s</span> office was located in a container donated by Germany?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Humankind 2]]></title>
-        <id>https://en.wikipedia.org/wiki/Humankind_2</id>
-        <link href="https://en.wikipedia.org/wiki/Humankind_2"/>
-        <updated>2026-12-03T19:00:36.108Z</updated>
-        <content type="html"><![CDATA[... that the founding myths of civilizations will affect how civilizations are built in <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Humankind_2" title="Humankind 2">Humankind<span typeof="mw:Entity">&nbsp;</span>2</a></b></i><span style="padding-left:0.15em;"><span typeof="mw:Entity">?</span></span>]]></content>
+        <title type="html"><![CDATA[Oregon State–Washington State football rivalry]]></title>
+        <id>https://en.wikipedia.org/wiki/Oregon_State%E2%80%93Washington_State_football_rivalry</id>
+        <link href="https://en.wikipedia.org/wiki/Oregon_State%E2%80%93Washington_State_football_rivalry"/>
+        <updated>2026-12-04T14:03:29.116Z</updated>
+        <content type="html"><![CDATA[... that the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Oregon_State–Washington_State_football_rivalry" title="Oregon State–Washington State football rivalry">Oregon State–Washington State football rivalry</a></b> was played twice in 2025, only the third time in modern college football history that a game was played twice in the regular season?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[a mineral]]></title>
-        <id>https://en.wikipedia.org/wiki/Kyawthuite</id>
-        <link href="https://en.wikipedia.org/wiki/Kyawthuite"/>
-        <updated>2026-12-03T19:00:36.109Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kyawthuite" title="Kyawthuite">a mineral</a></b> has only been found once?]]></content>
+        <title type="html"><![CDATA[Mihr Chand]]></title>
+        <id>https://en.wikipedia.org/wiki/Mihr_Chand</id>
+        <link href="https://en.wikipedia.org/wiki/Mihr_Chand"/>
+        <updated>2026-12-04T14:03:29.117Z</updated>
+        <content type="html"><![CDATA[... that the extended signature of the Indian artist <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mihr_Chand" title="Mihr Chand">Mihr Chand</a></b> suggests that he is the son of Ganga Ram, but it is uncertain which Ganga Ram is his father?]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[National Socialist Network]]></title>
+        <id>https://en.wikipedia.org/wiki/National_Socialist_Network</id>
+        <link href="https://en.wikipedia.org/wiki/National_Socialist_Network"/>
+        <updated>2026-12-04T14:03:29.118Z</updated>
+        <content type="html"><![CDATA[... that members of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/National_Socialist_Network" title="National Socialist Network">National Socialist Network</a></b> were chased away by skinheads when they attempted to gatecrash an antifascist event?]]></content>
     </entry>
 </feed>
