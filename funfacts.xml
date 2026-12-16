@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-16T01:28:20.646Z</updated>
+    <updated>2026-12-16T16:14:47.083Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -38,14 +38,14 @@
         <id>https://en.wikipedia.org/wiki/Nihonbashi_Nomura_Building</id>
         <link href="https://en.wikipedia.org/wiki/Nihonbashi_Nomura_Building"/>
         <updated>2026-12-16T01:28:18.832Z</updated>
-        <content type="html"><![CDATA[... that the facade of the historic <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Nihonbashi_Nomura_Building" title="Nihonbashi Nomura Building">Nihonbashi Nomura Building</a></b>, has been preserved into the base of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Tokyo_Midtown_Nihonbashi" title="Tokyo Midtown Nihonbashi">Tokyo Midtown Nihonbashi</a></b>?]]></content>
+        <content type="html"><![CDATA[... that the facade of the historic <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Nihonbashi_Nomura_Building" title="Nihonbashi Nomura Building">Nihonbashi Nomura Building</a></b> has been preserved into the base of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Tokyo_Midtown_Nihonbashi" title="Tokyo Midtown Nihonbashi">Tokyo Midtown Nihonbashi</a></b>?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Anastasia Kingsnorth]]></title>
         <id>https://en.wikipedia.org/wiki/Anastasia_Kingsnorth</id>
         <link href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth"/>
         <updated>2026-12-16T01:28:18.833Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth" title="Anastasia Kingsnorth">Anastasia Kingsnorth</a></b> was one of the YouTubers that took part in an NHS fundraising scheme during <span class="nowrap">COVID-19</span> lockdowns?]]></content>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth" title="Anastasia Kingsnorth">Anastasia Kingsnorth</a></b> was one of the YouTubers who took part in an NHS fundraising scheme during <span class="nowrap">COVID-19</span> lockdowns?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Good Morning, Sleeping Lion 2]]></title>
