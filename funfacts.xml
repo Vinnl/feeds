@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-17T11:51:29.186Z</updated>
+    <updated>2026-12-17T21:27:02.567Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -24,14 +24,14 @@
         <id>https://en.wikipedia.org/wiki/Mirei_Sasaki</id>
         <link href="https://en.wikipedia.org/wiki/Mirei_Sasaki"/>
         <updated>2026-12-17T11:51:25.135Z</updated>
-        <content type="html"><![CDATA[... that future actress <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mirei_Sasaki" title="Mirei Sasaki">Mirei Sasaki</a></b> appeared in Taiwanese news footage when she was a child fleeing an earthquake in her underwear?]]></content>
+        <content type="html"><![CDATA[... that future actress <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mirei_Sasaki" title="Mirei Sasaki">Mirei Sasaki</a></b> appeared in Taiwanese news footage when she was a child fleeing an earthquake?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[a character]]></title>
         <id>https://en.wikipedia.org/wiki/Sayori</id>
         <link href="https://en.wikipedia.org/wiki/Sayori"/>
         <updated>2026-12-17T11:51:25.135Z</updated>
-        <content type="html"><![CDATA[... that a writer for <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/IGN" title="IGN">IGN Japan</a></i> viewed <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Sayori" title="Sayori">a<span typeof="mw:Entity">&nbsp;</span>character</a></b><span class="nowrap"><span typeof="mw:Entity">'</span>s</span> suicide in <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!" title="Doki Doki Literature Club!">Doki Doki Literature Club!</a></i> to be ethical?]]></content>
+        <content type="html"><![CDATA[... that a computer file representing <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Sayori" title="Sayori">a<span typeof="mw:Entity">&nbsp;</span>character</a></b> in <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!" title="Doki Doki Literature Club!">Doki Doki Literature Club!</a></i> leads to a website that details human experimentation?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[a U.S. government work camp]]></title>
