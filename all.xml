@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://Vinnl.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-21T13:26:17.824Z</updated>
+    <updated>2026-12-21T23:45:08.149Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[Michael Tilson Thomas (Wikipedia — did you know?)]]></title>
@@ -19,13 +19,6 @@
         <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/1976_Jumbo_Lottery_chaos" title="1976 Jumbo Lottery chaos">a lottery sale in Japan</a></b> resulted in the deaths of two people and more than 30 injuries?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gio Scotti (Wikipedia — did you know?)]]></title>
-        <id>https://en.wikipedia.org/wiki/Gio_Scotti</id>
-        <link href="https://en.wikipedia.org/wiki/Gio_Scotti"/>
-        <updated>2026-12-21T13:26:15.130Z</updated>
-        <content type="html"><![CDATA[... that Italian influencer and model <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gio_Scotti" title="Gio Scotti">Gio Scotti</a></b> was once featured in a short-form video made by Trump's Department of Homeland Security?]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Hipódromo de Arequipa (Wikipedia — did you know?)]]></title>
         <id>https://en.wikipedia.org/wiki/Hip%C3%B3dromo_de_Arequipa</id>
         <link href="https://en.wikipedia.org/wiki/Hip%C3%B3dromo_de_Arequipa"/>
@@ -33,11 +26,11 @@
         <content type="html"><![CDATA[... that a horse named Disney lost a race at the predecessor of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Hipódromo_de_Arequipa" title="Hipódromo de Arequipa">Hipódromo de Arequipa</a></b> despite being the only horse running?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[a black-metal album (Wikipedia — did you know?)]]></title>
+        <title type="html"><![CDATA[a black metal album (Wikipedia — did you know?)]]></title>
         <id>https://en.wikipedia.org/wiki/Fas_%E2%80%93_Ite,_Maledicti,_in_Ignem_Aeternum</id>
         <link href="https://en.wikipedia.org/wiki/Fas_%E2%80%93_Ite,_Maledicti,_in_Ignem_Aeternum"/>
         <updated>2026-12-21T13:26:15.141Z</updated>
-        <content type="html"><![CDATA[... that the graphic artist for <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fas_–_Ite,_Maledicti,_in_Ignem_Aeternum" title="Fas – Ite, Maledicti, in Ignem Aeternum">a black-metal album</a></b> earned two months' rent for tracing works by <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Francisco_Goya" title="Francisco Goya">Francisco Goya</a>?]]></content>
+        <content type="html"><![CDATA[... that the graphic artist for <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fas_–_Ite,_Maledicti,_in_Ignem_Aeternum" title="Fas – Ite, Maledicti, in Ignem Aeternum">a black metal album</a></b> said the commission paid his rent for more than two months?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Marija Buždon-Slomić (Wikipedia — did you know?)]]></title>
