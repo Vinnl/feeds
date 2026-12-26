@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://Vinnl.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-26T11:52:04.601Z</updated>
+    <updated>2026-12-26T21:01:18.251Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[Irène Joliot-Curie (Wikipedia — did you know?)]]></title>
@@ -37,7 +37,7 @@
         <id>https://en.wikipedia.org/wiki/My_Memory_of_Us</id>
         <link href="https://en.wikipedia.org/wiki/My_Memory_of_Us"/>
         <updated>2026-12-26T11:52:01.799Z</updated>
-        <content type="html"><![CDATA[... that a <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Patrick_Stewart" title="Patrick Stewart">Patrick Stewart</a>-narrated <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/My_Memory_of_Us" title="My Memory of Us">videogame featuring robot overlords</a></b> has been seen as an allegory of the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Occupation_of_Poland_during_World_War_II" title="Occupation of Poland during World War II">Nazi occupation of Poland</a>?]]></content>
+        <content type="html"><![CDATA[... that a <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Patrick_Stewart" title="Patrick Stewart">Patrick Stewart</a>–narrated <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/My_Memory_of_Us" title="My Memory of Us">videogame featuring robot overlords</a></b> has been seen as an allegory of the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Occupation_of_Poland_during_World_War_II" title="Occupation of Poland during World War II">Nazi occupation of Poland</a>?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[climbing guidebooks (Wikipedia — did you know?)]]></title>
